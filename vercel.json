@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "maestranza-hogar-y5d8.vercel.app" }],
+      "destination": "https://www.maestranzahogar.com.ar/:path*",
+      "permanent": true
+    }
+  ]
+}
